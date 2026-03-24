@@ -1,6 +1,6 @@
-# v20251221 ----
+# v20260227 ----
 download.file(
-  "https://github.com/Seo-4d696b75/station_database/raw/v20251221/out/extra/json.zip",
+  "https://github.com/Seo-4d696b75/station_database/raw/v20260227/out/extra/json.zip",
   (data_zip <- tempfile(fileext = ".zip"))
 )
 unzip(data_zip, exdir = here::here("data-raw"))
